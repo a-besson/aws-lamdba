@@ -53,7 +53,7 @@ resource "aws_s3_object" "deploy_lambda_to_s3" {
 #
 module "lambda" {
   source  = "terraform-aws-modules/lambda/aws"
-  version = "8.13.2"
+  version = "8.13.3"
 
   function_name = var.lambda_function_name
   handler       = "com.aws.lambda.springboot.rest.StreamLambdaHandler::handleRequest"
