@@ -97,7 +97,7 @@ Floci through the container engine socket. Nothing is sent to AWS and no credent
 ├── build-quarkus-lambda-api-gateway-rest.yml
 ├── build-springboot-lambda.yml
 ├── build-springboot-lambda-api-gateway-rest.yml
-├── check-cyber.yml                               # KICS + Trivy config/fs, SARIF upload
+├── check-cyber.yml                               # KICS + Trivy config/fs/SBOM (resolved Maven tree), SARIF upload
 └── check-quality.yml                             # pre-commit run --all-files + CodeQL (Java, PR and weekly)
 ```
 

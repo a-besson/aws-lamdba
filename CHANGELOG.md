@@ -1,5 +1,10 @@
 # Changelog
 
+## [2026-12-28] - Daily Log - Dependency gates block vulnerable and untested updates
+
+- **security**: the Trivy dependency gate passed while `tomcat-embed-core` 11.0.27 (CVE-2026-118028, CRITICAL) was in the tree: Trivy resolves `pom.xml` files itself and drops what Maven Central answers with HTTP 429; `check-cyber` and `task trivy` now also scan the CycloneDX SBOM of the tree resolved by Maven (`cyclonedx-maven-plugin` 2.9.3, test scope included)
+- **renovate**: `platformAutomerge: false`, Renovate merges only once the checks are green (no check is required by the `main` ruleset, so GitHub auto-merge merged seconds after the PR opened, red builds included)
+
 ## [2026-11-14] - Daily Log - Renovate covers the Terraform test fixtures
 
 - **renovate**: `ignorePaths` overrides the `config:recommended` default without `**/tests/**`, so the `terraform/tests/setup` fixtures follow the aws provider bumps (they stayed on 6.71.0 after #109 and broke `terraform init` in the lint jobs)
