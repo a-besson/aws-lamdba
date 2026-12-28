@@ -129,7 +129,9 @@ tasks:
     desc: Scan IaC misconfigurations, dependency vulnerabilities and secrets with Trivy (fails on HIGH/CRITICAL)
     cmds:
       - trivy config --config trivy.yaml .
+      - mvn -B -ntp org.cyclonedx:cyclonedx-maven-plugin:makeAggregateBom
       - trivy fs --config trivy.yaml --scanners vuln,secret .
+      - trivy sbom --config trivy.yaml target/bom.json
 
   scan:
     desc: Run KICS and Trivy
