@@ -1,5 +1,9 @@
 # Changelog
 
+## [2026-12-28] - Daily Log - Spring Cloud train matching Spring Boot 4.2
+
+- **spring**: Spring Cloud 2025.1.5 → 2026.0.1, the train built on Spring Boot 4.2 (2025.1.x is listed for Boot 4.0 and 4.1 only): `spring-cloud-function-*` 5.0.6 → 5.1.1, no other artifact of the resolved tree changes
+
 ## [2026-11-14] - Daily Log - Renovate covers the Terraform test fixtures
 
 - **renovate**: `ignorePaths` overrides the `config:recommended` default without `**/tests/**`, so the `terraform/tests/setup` fixtures follow the aws provider bumps (they stayed on 6.71.0 after #109 and broke `terraform init` in the lint jobs)
