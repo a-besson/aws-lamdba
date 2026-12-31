@@ -1,5 +1,9 @@
 # Changelog
 
+## [2026-12-31] - Daily Log - Pin the KICS scanner image
+
+- **security**: KICS `v2.1.20` → `v2.2.3`, pinned by digest (`check-cyber` workflow and `task kics`): the `v2.1.20` tag was overwritten with a malicious image on 2026-04-22 (Checkmarx KICS Docker Hub compromise)
+
 ## [2026-11-14] - Daily Log - Renovate covers the Terraform test fixtures
 
 - **renovate**: `ignorePaths` overrides the `config:recommended` default without `**/tests/**`, so the `terraform/tests/setup` fixtures follow the aws provider bumps (they stayed on 6.71.0 after #109 and broke `terraform init` in the lint jobs)
