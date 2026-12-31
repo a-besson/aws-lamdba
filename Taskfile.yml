@@ -2,7 +2,7 @@
 version: "3"
 
 vars:
-  KICS_IMAGE: docker.io/checkmarx/kics:v2.1.20
+  KICS_IMAGE: docker.io/checkmarx/kics:v2.2.3@sha256:3a4b37f6dc3e76b0169130e670f439f6d58e3a297734ff9ce1ceac5430634120
   # Integration tests start the Floci emulator with Testcontainers. Podman is reached through the machine socket
   # (Ryuk cannot run there); a Docker host already configured in DOCKER_HOST is used as is.
   CONTAINER_ENV: |
